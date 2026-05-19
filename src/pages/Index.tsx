@@ -8,7 +8,7 @@ import SPDA from "@/components/SPDA";
 import Thermography from "@/components/Thermography";
 import AirConditioningStudy from "@/components/AirConditioningStudy";
 import Process from "@/components/Process";
-import Testimonials from "@/components/Testimonials";
+// import Testimonials from "@/components/Testimonials"; // temporariamente oculto
 import ContactForm from "@/components/ContactForm";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
