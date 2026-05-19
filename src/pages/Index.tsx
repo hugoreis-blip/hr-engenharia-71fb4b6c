@@ -39,7 +39,7 @@ const Index = () => {
         <Thermography />
         <AirConditioningStudy />
         <Process />
-        <Testimonials />
+        {/* <Testimonials /> temporariamente oculto */}
         <ContactForm />
       </main>
       <Footer />
