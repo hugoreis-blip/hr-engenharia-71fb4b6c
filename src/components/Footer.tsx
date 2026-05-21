@@ -36,7 +36,7 @@ const Footer = () => {
     "Laudos Técnicos",
     "Termografia Predial",
     "Projetos Elétricos",
-    "Carregadores EV",
+    "Subestações",
     "Adequações Elétricas",
   ];
 
