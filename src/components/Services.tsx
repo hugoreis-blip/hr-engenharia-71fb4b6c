@@ -4,7 +4,6 @@ import {
   Thermometer, 
   Building2, 
   PenTool, 
-  Car, 
   Wrench, 
   FolderCheck 
 } from "lucide-react";
