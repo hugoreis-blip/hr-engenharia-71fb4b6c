@@ -4,7 +4,6 @@ import {
   Thermometer, 
   Building2, 
   PenTool, 
-  Car, 
   Wrench, 
   FolderCheck 
 } from "lucide-react";
@@ -41,12 +40,6 @@ const Services = () => {
       title: "Projetos Elétricos",
       description:
         "Elaboração de projetos elétricos conforme NBR 5410 e NBR 14039, com memorial descritivo completo.",
-    },
-    {
-      icon: Car,
-      title: "Carregadores Elétricos",
-      description:
-        "Instalação de infraestrutura e pontos de carregamento para veículos elétricos em garagens de condomínios.",
     },
     {
       icon: Wrench,
