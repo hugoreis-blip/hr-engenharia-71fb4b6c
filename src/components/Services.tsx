@@ -42,12 +42,6 @@ const Services = () => {
         "Elaboração de projetos elétricos conforme NBR 5410 e NBR 14039, com memorial descritivo completo.",
     },
     {
-      icon: Car,
-      title: "Carregadores Elétricos",
-      description:
-        "Instalação de infraestrutura e pontos de carregamento para veículos elétricos em garagens de condomínios.",
-    },
-    {
       icon: Wrench,
       title: "Adequações Elétricas",
       description:
