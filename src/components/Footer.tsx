@@ -54,9 +54,6 @@ const Footer = () => {
               Especialistas em engenharia elétrica para condomínios desde 2005. Mais de 20
               anos garantindo segurança e conformidade.
             </p>
-            <p className="text-primary-foreground/50 text-xs mb-5">
-              CNPJ: 07.516.375/0001-58
-            </p>
             <div className="flex items-center gap-4">
               <a
                 href="https://www.instagram.com/hrengenhariaeletrica/"
