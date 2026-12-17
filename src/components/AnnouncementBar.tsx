@@ -26,7 +26,7 @@ const AnnouncementBar = () => {
       <div className="container-section flex items-start justify-center gap-2 py-3 sm:items-center">
         <CalendarDays aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 sm:mt-0 sm:h-5 sm:w-5" />
         <p className="min-w-0 whitespace-normal break-words text-center text-xs font-semibold leading-relaxed sm:text-sm">
-          AVISO DE RECESSO: Estaremos em férias coletivas de 23/12 a 03/01. Deixe sua mensagem no WhatsApp — retornaremos em 04/01!
+          AVISO DE RECESSO: Estaremos em férias coletivas de 22/12 a 03/01. Deixe sua mensagem no WhatsApp — retornaremos em 04/01!
         </p>
       </div>
     </div>
